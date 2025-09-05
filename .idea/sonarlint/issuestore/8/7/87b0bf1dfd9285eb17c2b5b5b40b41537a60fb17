@@ -1,0 +1,51 @@
+
+s	java:S127Å"XRefactor the code in order to not assign to this loop counter from within the loop body.(ÍĞÇ³øÿÿÿÿ
+m	java:S127Æ"XRefactor the code in order to not assign to this loop counter from within the loop body.(¨…ÄK
+F
+java:S1066 "/Merge this if statement with the enclosing one.(¶šŞĞ
+h
+java:S3776L"RRefactor this method to reduce its Cognitive Complexity from 18 to the 15 allowed.(ÌÔáõ
+h
+java:S6204 "RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(¤İI
+@	java:S106±"+Replace this use of System.out by a logger.(¨Ğû
+A	java:S106³"+Replace this use of System.out by a logger.(£ë
+A	java:S106¼"+Replace this use of System.out by a logger.(ŞÖ‚®
+A	java:S106Á"+Replace this use of System.out by a logger.(£¹êå
+A	java:S106Ä"+Replace this use of System.out by a logger.(ÌÂ—
+F	java:S106Í"+Replace this use of System.out by a logger.(…„—‡ûÿÿÿÿ
+n
+java:S3776Ô"RRefactor this method to reduce its Cognitive Complexity from 35 to the 15 allowed.(Ç½Ã¢ıÿÿÿÿ
+H
+java:S1602Ú",Remove useless curly braces around statement(®æ§ùüÿÿÿÿ
+A	java:S106Û"+Replace this use of System.out by a logger.(€«Ÿ
+F	java:S106â"+Replace this use of System.out by a logger.(§Ø€İÿÿÿÿÿ
+F	java:S106Ã"+Replace this use of System.out by a logger.(Èá·şıÿÿÿÿ
+F	java:S106Ç"+Replace this use of System.out by a logger.(Èá·şıÿÿÿÿ
+F	java:S106È"+Replace this use of System.out by a logger.(´ˆÁÙûÿÿÿÿ
+F	java:S106Ğ"+Replace this use of System.out by a logger.(«Œë¶ıÿÿÿÿ
+A	java:S106Õ"+Replace this use of System.out by a logger.(ÂÓ˜º
+A	java:S106Û"+Replace this use of System.out by a logger.(íƒÔô
+=
+java:S1168ï"&Return an empty array instead of null.(¥¹ï
+G
+java:S1481ô"+Remove this unused "result" local variable.(Ó°¬Ñøÿÿÿÿ
+A	java:S106ü"+Replace this use of System.out by a logger.(÷øàà
+A	java:S106"+Replace this use of System.out by a logger.(£²çÎ
+A	java:S106‡"+Replace this use of System.out by a logger.(ñ¯ª
+L
+java:S1481¦")Remove this unused "test" local variable.(Ú øüøÿÿÿÿ8Ş×ŞØ›1
+F	java:S106¨"+Replace this use of System.out by a logger.(‰ªØüşÿÿÿÿ
+W	java:S125©"<This block of commented-out lines of code should be removed.(ä±òŒúÿÿÿÿ
+Q
+java:S1128"4Remove this unused import 'org.w3c.dom.ls.LSOutput'.(Ò½¾Š8ß×ŞØ›1
+Q
+java:S1128"/Remove this unused import 'java.time.Duration'.(ëá¯‰üÿÿÿÿ8ß×ŞØ›1
+`
+java:S1128">Remove this unused import 'java.time.temporal.TemporalAmount'.(©¡”»üÿÿÿÿ8à×ŞØ›1
+^
+java:S1128"<Remove this unused import 'java.time.temporal.TemporalUnit'.(¨çùÿÿÿÿÿÿ8à×ŞØ›1
+`
+java:S1128	"CRemove this unused import 'java.util.concurrent.ThreadLocalRandom'.(¨ÏÙî8à×ŞØ›1
+U
+java:S1128
+"8Remove this unused import 'java.util.function.Function'.(»³Í8à×ŞØ›1

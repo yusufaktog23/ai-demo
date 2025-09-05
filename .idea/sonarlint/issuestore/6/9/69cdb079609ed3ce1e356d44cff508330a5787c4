@@ -1,0 +1,34 @@
+
+M
+java:S1135"2Complete the task associated to this TODO comment.(ö‘ÌÊûÿÿÿÿ
+Q	java:S125M"<This block of commented-out lines of code should be removed.(¡»ƒÇ
+Q	java:S125O"<This block of commented-out lines of code should be removed.(¯ë½Ğ
+m
+java:S3776x"RRefactor this method to reduce its Cognitive Complexity from 25 to the 15 allowed.(¼ Òşüÿÿÿÿ
+@	java:S106|"+Replace this use of System.out by a logger.(¨³Ë
+?	java:S106}"+Replace this use of System.out by a logger.(ñ÷,
+@	java:S106~"+Replace this use of System.out by a logger.(¨³Ë
+i
+java:S6204‰"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(Óíû€
+F	java:S106¼"+Replace this use of System.out by a logger.(ˆ  Šşÿÿÿÿ
+F	java:S106½"+Replace this use of System.out by a logger.(Ñ°À“şÿÿÿÿ
+I
+java:S1481Ã"-Remove this unused "distance" local variable.(Ï­•úÿÿÿÿ
+R	java:S125Ä"<This block of commented-out lines of code should be removed.(Ï»»±
+W	java:S125Ğ"<This block of commented-out lines of code should be removed.(“…şÎÿÿÿÿÿ
+h
+java:S6204Ó"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ˆÆ…*
+A	java:S106Ô"+Replace this use of System.out by a logger.(ÂÆ´
+i
+java:S6204ë"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(®Ãİƒ
+Q
+java:S1117ş"5Rename "i" which hides the field declared at line 39.(é‹Ä¢ıÿÿÿÿ
+Q
+java:S1117‡"5Rename "i" which hides the field declared at line 39.(é‹Ä¢ıÿÿÿÿ
+A	java:S106°"+Replace this use of System.out by a logger.(óÕ¡Í
+C
+java:S1481³",Remove this unused "ignored" local variable.(†„¥ƒ
+H
+java:S1128"2Remove this unused import 'java.awt.geom.Point2D'.(ˆÕ­Ü
+R
+java:S1128"7Remove this unused import 'java.util.stream.IntStream'.(ÙÉ½Ÿùÿÿÿÿ

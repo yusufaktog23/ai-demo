@@ -1,0 +1,9 @@
+
+F
+java:S1659"$Declare "bSpeed" on a separate line.(®¯Ò¡þÿÿÿÿ8Êœ¤ÂÄ1
+D
+java:S3010""Remove this assignment of "frame".(«Õ•Þüÿÿÿÿ8éœ¤ÂÄ1
+W	java:S125L"<This block of commented-out lines of code should be removed.(ÊŸÜ,8ùœ¤ÂÄ1
+]	java:S125S"<This block of commented-out lines of code should be removed.(ˆ˜ƒ’üÿÿÿÿ8úœ¤ÂÄ1
+L	java:S106d"+Replace this use of System.out by a logger.(Þà‹žÿÿÿÿÿ8ˆ¤ÂÄ1
+]	java:S125u"<This block of commented-out lines of code should be removed.(ÒíáÁþÿÿÿÿ8Œ¤ÂÄ1
